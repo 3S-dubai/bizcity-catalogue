@@ -3,8 +3,8 @@
 A digital catalogue of BizCity Group's serviced offices, coworking and meeting spaces across three landmark Dubai addresses.
 
 ## Locations
-- **Biz City** - City Tower 2, 14th Floor, Sheikh Zayed Road, Dubai
-- **Biz Elite** - Office 2701, 27th Floor, Sheikh Rashid Tower, DWTC, Dubai
+- **Biz City** - 14th Floor, City Tower 2, Sheikh Zayed Road, Dubai
+- **Biz Elite** - Office 2701, 27th Floor, Sheikh Rashid Tower, Dubai World Trade Centre, Dubai
 - **Biz Platinum** - 21st Floor, Sheikh Rashid Tower, DWTC, Dubai
 
 ## View it
@@ -13,6 +13,6 @@ A digital catalogue of BizCity Group's serviced offices, coworking and meeting s
 - Save a PDF anytime via the **Save PDF** button or Ctrl+P.
 
 ## Contact
-- Call / WhatsApp: +971 50 710 1488
+- Call / WhatsApp: +971 4 354 5416
 - Email: admin@bizcitygroup.com
 - Web: https://bizcitygroup.com
